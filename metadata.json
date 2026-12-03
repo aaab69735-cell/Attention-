@@ -1,0 +1,6 @@
+{
+  "name": "فێرگەی عەرەبی و جڵفەی عێراقی",
+  "description": "ماڵپەڕی پڕۆفیشناڵی فێربوونی زمانی عەرەبی و جڵفەی عێراقی بە کوردیی سۆرانی لەگەڵ خوێندنەوەی کتێب و فایلی PDF، چیرۆک، دەنگ، قسەکردن و تاقیکردنەوە.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
